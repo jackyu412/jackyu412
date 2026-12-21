@@ -17,9 +17,10 @@ primarily writing code for simulating and optimizing quantum optics for research
 **nongaussian-states-for-sensing** _(private)_
 code for the non-Gaussian states work in the Adhikari Group.
 
-**pasadena-seismic-tomography** *(private, WIP)*for fun and still WIP: looking at seismic tomography of the Pasadena area, and what unusual info one can extract from seismo data
+**pasadena-seismic-tomography** _(private, WIP)_
+looking at seismic tomography of the Pasadena area, and what unusual info one can extract from seismo data
 
 **[pi-camera-gui](https://github.com/jackyu412/pi-camera-gui)**  
-built this to improve optical alignment in the nearish infrared ranges.
+setup a little Pi camera 2 NoIr to improve optical alignment in the nearish infrared range, and wrote a gui for the pi camera on a small lcd screen.
 
 feel free to reach out: [jackyu@caltech.edu](mailto:jackyu@caltech.edu) · [LinkedIn](https://linkedin.com/in/jack-s-yu) · [website](https://…)
